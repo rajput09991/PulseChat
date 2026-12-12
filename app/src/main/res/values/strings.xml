@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">PulseChat</string>
+    <string name="app_tagline">Fast, simple real-time messaging</string>
+
+    <string name="title_login">Welcome Back</string>
+    <string name="subtitle_login">Sign in to continue chatting</string>
+    <string name="hint_email">Email address</string>
+    <string name="hint_password">Password</string>
+    <string name="action_sign_in">Sign In</string>
+    <string name="prompt_no_account">New to PulseChat? Create an account</string>
+
+    <string name="title_register">Create Account</string>
+    <string name="subtitle_register">Set up your profile to get started</string>
+    <string name="hint_name">Display name</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="action_register">Create Account</string>
+    <string name="prompt_have_account">Already have an account? Sign in</string>
+
+    <string name="empty_contacts">No other users registered yet.</string>
+    <string name="hint_message">Type a message…</string>
+
+    <string name="title_settings">Profile Settings</string>
+    <string name="hint_status">Status message</string>
+    <string name="action_save">Save Changes</string>
+
+    <string name="logout_title">Sign Out</string>
+    <string name="logout_prompt">Are you sure you want to sign out of PulseChat?</string>
+    <string name="action_yes">Sign Out</string>
+    <string name="action_no">Cancel</string>
+
+    <string name="delete_message_title">Delete Message</string>
+    <string name="delete_message_prompt">Remove this message from your chat history?</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+
+    <string name="camera_photo_captured">Photo captured</string>
+    <string name="profile_updated">Profile updated</string>
+
+    <string name="error_empty_name">Please enter your display name</string>
+    <string name="error_invalid_email">Please enter a valid email address</string>
+    <string name="error_short_password">Password must be at least 6 characters</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_auth_failed">Authentication failed</string>
+    <string name="error_registration_failed">Could not create account</string>
+    <string name="error_avatar_upload_fallback">Avatar upload failed; using default avatar</string>
+    <string name="error_profile_save">Could not save profile</string>
+    <string name="error_loading_contacts">Failed to load contacts</string>
+    <string name="error_loading_messages">Failed to load messages</string>
+    <string name="error_loading_profile">Failed to load profile</string>
+    <string name="error_empty_message">Enter a message first</string>
+</resources>

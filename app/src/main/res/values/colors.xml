@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pulse_primary">#1E3A8A</color>
+    <color name="pulse_primary_dark">#172554</color>
+    <color name="pulse_accent">#0EA5E9</color>
+    <color name="pulse_surface">#F8FAFC</color>
+    <color name="pulse_card">#FFFFFF</color>
+    <color name="pulse_text_primary">#0F172A</color>
+    <color name="pulse_text_secondary">#64748B</color>
+    <color name="pulse_outgoing_bubble">#1E3A8A</color>
+    <color name="pulse_incoming_bubble">#E2E8F0</color>
+    <color name="pulse_divider">#E2E8F0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
